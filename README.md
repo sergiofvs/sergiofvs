@@ -9,7 +9,6 @@ Nos últimos anos, tenho aprofundado conhecimentos em **arquitetura de aplicaç�
 
 ## 🧰 Stack & Tecnologias
 
-### 🎨 Badges principais
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge" />
@@ -28,99 +27,98 @@ Nos últimos anos, tenho aprofundado conhecimentos em **arquitetura de aplicaç�
 </p>
 
 ### 💻 Frontend
-- HTML5  
-- CSS3 / SCSS / Less / Dart Sass  
-- JavaScript ES6+  
-- TypeScript  
-- Angular (incluindo Angular 17)  
-- Vue.js  
-- Bootstrap (3 a 5)  
-- Webpack, Vite  
-- Handlebars  
-- RxJS (programação reativa)  
-- Micro front-ends  
+- HTML5
+- CSS3, SCSS, Less, Dart Sass
+- JavaScript ES6+
+- TypeScript
+- Angular (a partir da v17)
+- Vue.js
+- Bootstrap (3 a 5)
+- Webpack, Vite
+- Handlebars
+- RxJS (programação reativa)
+- Micro front-ends
 
 ### 🟩 Backend / Runtime
-- Node.js  
+- Node.js
 
 ### 🎨 UI / UX & Design
-- Figma  
-- Adobe Illustrator  
-- Adobe Photoshop  
-- Arquitetura da informação  
-- Wireframes, protótipos e layouts responsivos  
-- Acessibilidade e boas práticas de web semântica  
+- Figma
+- Adobe Illustrator
+- Adobe Photoshop
+- Arquitetura da informação
+- Wireframes, protótipos e layouts responsivos
+- Acessibilidade e boas práticas de web semântica
 
 ### ☁️ DevOps & Cloud
-- Git & GitHub  
-- CI/CD (IuPipes, pipelines)  
-- AWS Cloudfront  
-- AWS S3  
-- AWS Cloud (estudos para certificação Practitioner)
+- Git & GitHub
+- CI/CD (IuPipes, pipelines)
+- AWS (Cloudfront, S3 - estudando para certificação Practitioner)
 
 ### 🧪 Testes
-- Jest  
-- Cypress  
-- Testes unitários, integração e E2E  
+- Jest
+- Mocha
+- Cypress
+- Testes unitários, integração e E2E
 
 ---
 
 ## 📚 O que estou estudando e aprimorando
-- Fundamentos e consultoria OpenAI  
-- AWS Cloud (certificação Practitioner)  
-- Programação reativa e gestão de estado (Angular + RxJS)  
-- Arquitetura de software (monolito, micro serviços e micro front-ends)  
-- Automação de workflow front-end (Webpack, Vite)  
-- Testes unitários, integração e E2E  
-- Template engine HTML via Handlebars  
-- CSS Grid layouts  
-- Prototipagem e design de interface com Figma  
-- Versionamento de código com Git  
+- Fundamentos e consultoria OpenAI
+- AWS Cloud (certificação Practitioner)
+- Programação reativa e gestão de estado (Angular + RxJS)
+- Arquitetura de software (monolito, micro serviços e micro front-ends)
+- Automação de workflow front-end (Webpack, Vite)
+- Testes unitários, integração e E2E
+- Template engine HTML via Handlebars
+- CSS Grid layouts
+- Prototipagem e design de interface com Figma
+- Versionamento de código com Git
 
 ---
 
 ## 💼 Experiência profissional (resumo)
 
-### 🧑‍💻 Frontend Developer — Everis (2022–2026)
-Desenvolvimento de aplicações Angular para grandes bancos, com foco em:
-- Acessibilidade  
-- Micro front-ends  
-- Testes (unitários, integração e E2E)  
-- CI/CD  
-- Infraestrutura AWS (Cloudfront, S3)  
-- Prototipação de telas no Figma  
+### 🧑‍💻 Engenheiro de Software Frontend — NTT Data (2022–hoje)
+Desenvolvimento de aplicações Angular para clientes de grande porte, com foco em:
+- Acessibilidade
+- Micro front-ends
+- Testes (unitários, integração e E2E)
+- CI/CD
+- Infraestrutura AWS (Cloudfront, S3)
+- Prototipação de telas no Figma
 
 ### 🎨 Lead UI Designer Pleno — Clubesix Tecnologia (2017–2019)
-- Liderança de equipe  
-- Criação de sistemas internos  
-- Design de interfaces  
-- Desenvolvimento frontend  
-- Comunicação entre diretoria e equipe  
+- Liderança de equipe
+- Criação de sistemas internos
+- Design de interfaces
+- Desenvolvimento frontend
+- Comunicação entre diretoria e equipe
 
 ### 🧩 UI Designer & Frontend Dev Pleno — Freelance (2016–hoje)
-- Consultoria  
-- Desenvolvimento de sites  
-- SEO  
-- Arquitetura da informação  
-- Prototipagem  
-- Integrações e ajustes de design  
+- Consultoria
+- Desenvolvimento de sites
+- SEO
+- Arquitetura da informação
+- Prototipagem
+- Integrações e ajustes de design
 
 ### 🧱 Frontend Dev Jr — BBM Brasil (2014–2015)
-- Codificação de layouts  
-- Contato com clientes  
-- Colaboração entre departamentos  
+- Codificação de layouts
+- Contato com clientes
+- Colaboração entre departamentos
 
 ---
 
 ## 🎯 Interesses de desenvolvimento
-- Arquitetura de software  
-- Micro front-ends  
-- UX aplicada ao desenvolvimento  
-- Automação de processos  
-- Cloud computing  
-- Design systems  
-- Acessibilidade digital  
-- Integração contínua e pipelines  
+- Arquitetura de software
+- Micro front-ends
+- UX aplicada ao desenvolvimento
+- Automação de processos
+- Cloud computing
+- Design system
+- Acessibilidade digital
+- Integração contínua e pipelines
 
 ---
 
